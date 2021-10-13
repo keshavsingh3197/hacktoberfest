@@ -2,4 +2,5 @@
 # Folders from the your IDE create automatically
 ./.idea
 .vs
-.vscode
+config.bat
+node_modules
